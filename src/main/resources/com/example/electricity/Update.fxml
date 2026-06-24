@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="300.0" prefWidth="898.0" style="-fx-background-color: #8ce6db;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.electricity.UpdateController">
+   <children>
+      <HBox alignment="CENTER" prefHeight="40.0" prefWidth="700.0">
+         <children>
+            <Label text="Information">
+               <font>
+                  <Font name="Chalkboard" size="25.0" />
+               </font>
+            </Label>
+         </children>
+      </HBox>
+      <HBox prefHeight="260.0" prefWidth="898.0">
+         <children>
+            <VBox alignment="CENTER" prefHeight="260.0" prefWidth="128.0" spacing="5.0">
+               <children>
+                  <Label text="House Owner Name">
+                     <font>
+                        <Font name="Chalkboard" size="14.0" />
+                     </font>
+                  </Label>
+                  <ListView fx:id="personName" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #baf5ee;" />
+               </children>
+            </VBox>
+            <VBox alignment="CENTER" prefHeight="260.0" prefWidth="128.0" spacing="5.0">
+               <children>
+                  <Label text="Address">
+                     <font>
+                        <Font name="Chalkboard" size="14.0" />
+                     </font>
+                  </Label>
+                  <ListView fx:id="address" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #baf5ee;" />
+               </children>
+            </VBox>
+            <VBox alignment="CENTER" prefHeight="260.0" prefWidth="128.0" spacing="5.0">
+               <children>
+                  <Label text="Postal Code">
+                     <font>
+                        <Font name="Chalkboard" size="14.0" />
+                     </font>
+                  </Label>
+                  <ListView fx:id="pc" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #baf5ee;" />
+               </children>
+            </VBox>
+            <VBox alignment="CENTER" prefHeight="260.0" prefWidth="128.0" spacing="6.0">
+               <children>
+                  <Label text="Amount of Electricity">
+                     <font>
+                        <Font name="Chalkboard" size="13.0" />
+                     </font>
+                  </Label>
+                  <ListView fx:id="amtElectricity" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #baf5ee;" />
+               </children>
+            </VBox>
+            <VBox alignment="CENTER" prefHeight="260.0" prefWidth="128.0" spacing="5.0">
+               <children>
+                  <Label text="Monthly Bill">
+                     <font>
+                        <Font name="Chalkboard" size="14.0" />
+                     </font>
+                  </Label>
+                  <ListView fx:id="monthlyBill" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #baf5ee;" />
+               </children>
+            </VBox>
+            <VBox alignment="CENTER" prefHeight="260.0" prefWidth="128.0" spacing="5.0">
+               <children>
+                  <Label text="Price Per Kilo Watt">
+                     <font>
+                        <Font name="Chalkboard" size="14.0" />
+                     </font>
+                  </Label>
+                  <ListView fx:id="pricePerUnit" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #baf5ee;" />
+               </children>
+            </VBox>
+            <VBox alignment="CENTER" prefHeight="260.0" prefWidth="128.0" spacing="5.0">
+               <children>
+                  <Label text="Zone">
+                     <font>
+                        <Font name="Chalkboard" size="14.0" />
+                     </font>
+                  </Label>
+                  <ListView fx:id="zone" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #baf5ee;" />
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+   </children>
+</VBox>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane fx:id="mainPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="902.0" style="-fx-background-color: #80a6a1;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.electricity.mainController">
+   <top>
+      <VBox alignment="CENTER" prefHeight="130.0" prefWidth="900.0" spacing="10.0" style="-fx-background-color: #80a6a1;" BorderPane.alignment="CENTER">
+         <children>
+            <Label text="Electricity in Brampton Information">
+               <font>
+                  <Font name="Bradley Hand Bold" size="25.0" />
+               </font>
+               <VBox.margin>
+                  <Insets top="10.0" />
+               </VBox.margin>
+            </Label>
+            <Label text="Choose an Option">
+               <font>
+                  <Font name="Chalkboard" size="20.0" />
+               </font>
+            </Label>
+            <ComboBox fx:id="option" prefWidth="150.0" style="-fx-background-color: #b0d1cd;" />
+         </children>
+         <BorderPane.margin>
+            <Insets />
+         </BorderPane.margin>
+      </VBox>
+   </top>
+</BorderPane>

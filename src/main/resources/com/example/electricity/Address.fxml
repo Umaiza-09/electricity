@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="300.0" prefWidth="900.0" spacing="10.0" style="-fx-background-color: #89c1d9;" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.electricity.newAddressController">
+   <children>
+      <Label text="Add An Adress">
+         <font>
+            <Font name="Bradley Hand Bold" size="26.0" />
+         </font>
+      </Label>
+      <HBox prefHeight="90.0" prefWidth="200.0">
+         <children>
+            <VBox alignment="CENTER" prefHeight="100.0" prefWidth="300.0" spacing="10.0">
+               <children>
+                  <Label text="Property Owner Name:">
+                     <font>
+                        <Font name="Bodoni 72 Book" size="16.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="NewName" style="-fx-background-color: #aecad6;">
+                     <VBox.margin>
+                        <Insets left="15.0" right="15.0" />
+                     </VBox.margin>
+                  </TextField>
+               </children>
+            </VBox>
+            <VBox alignment="CENTER" prefHeight="100.0" prefWidth="300.0" spacing="10.0">
+               <children>
+                  <Label text="Address:">
+                     <font>
+                        <Font name="Bodoni 72 Book" size="16.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="Address" style="-fx-background-color: #aecad6;">
+                     <VBox.margin>
+                        <Insets left="15.0" right="15.0" />
+                     </VBox.margin>
+                  </TextField>
+               </children>
+            </VBox>
+            <VBox alignment="CENTER" prefHeight="100.0" prefWidth="300.0" spacing="10.0">
+               <children>
+                  <Label text="Postal Code:">
+                     <font>
+                        <Font name="Bodoni 72 Book" size="16.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="PC" style="-fx-background-color: #aecad6;">
+                     <VBox.margin>
+                        <Insets left="15.0" right="15.0" />
+                     </VBox.margin>
+                  </TextField>
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+      <HBox alignment="CENTER" prefHeight="90.0" prefWidth="900.0">
+         <children>
+            <VBox alignment="CENTER" prefHeight="100.0" prefWidth="300.0" spacing="10.0">
+               <children>
+                  <Label text="Amount of Electricity Used:">
+                     <font>
+                        <Font name="Bodoni 72 Book" size="16.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="AmtElectricity" style="-fx-background-color: #aecad6;">
+                     <VBox.margin>
+                        <Insets left="15.0" right="15.0" />
+                     </VBox.margin>
+                  </TextField>
+               </children>
+            </VBox>
+            <VBox alignment="CENTER" prefHeight="100.0" prefWidth="300.0" spacing="10.0">
+               <children>
+                  <Label text="Price Per Unit:">
+                     <font>
+                        <Font name="Bodoni 72 Book" size="16.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="PricePerUnit" style="-fx-background-color: #aecad6;">
+                     <VBox.margin>
+                        <Insets left="15.0" right="15.0" />
+                     </VBox.margin>
+                  </TextField>
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+      <HBox alignment="CENTER" prefHeight="60.0" prefWidth="900.0" spacing="20.0">
+         <children>
+            <Button mnemonicParsing="false" onAction="#save" style="-fx-background-color: #aecad6;" text="Save">
+               <font>
+                  <Font name="Bodoni 72 Book" size="16.0" />
+               </font>
+            </Button>
+            <Label fx:id="available" text="N/A">
+               <font>
+                  <Font name="Bodoni 72 Book" size="17.0" />
+               </font>
+            </Label>
+         </children>
+      </HBox>
+   </children>
+</VBox>
